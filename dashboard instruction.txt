@@ -1,0 +1,10 @@
+CMD açılıp,
+
+pip install streamlit pandas plotly numpy openpyxl yazılır ve Enter'a basılır.
+
+Kurulumlar gerçekleştikten sonra,
+
+python -m streamlit run "C:\Users\Kullanıcı_adiniz\dosyayi_hangi_klasore_koyduysaniz_o_klasor\dashboard.py"
+
+yazılarak Enter'a basılır. Python'a izin verdikten sonra tarayıcıdan açılan sekmeden dashboard görülebilir.
+
